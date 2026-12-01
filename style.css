@@ -2,13 +2,29 @@
     --accent-color: #e2e8f0;
 }
 
+html,
+body {
+    height: 100%;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    margin: 0;
+
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+}
+
 .welcome {
     color: var(--accent-color);
-    font-family: 'Arial', sans-serif;
     font-size: 2em;
     text-align: center;
     margin-top: 20px;
 }
+
 .navbar {
     background-color: #0f172a;
     padding: 1rem;
@@ -24,28 +40,8 @@
 .navbar a:hover {
     color: rgb(214, 13, 191);
 }
-body {
-    padding-bottom: 60px;
-    background-color: #0f172a;
-}
-.PcTool {
-   background-color: #1e293b;
-    padding: 2rem;
-    margin: 2rem auto;
-    width: 80%;
-    border-radius: 8px;
-    color: var(--accent-color);
-}
 
-.pctoolalinea {
-    font-size:small;
-    background-color: #1e293b;
-    padding: 2rem;
-    margin: 2rem auto;
-    width: 80%;
-    border-radius: 8px;
-    color: var(--accent-color);
-}
+.PcTool,
 .flappytekst {
     background-color: #1e293b;
     padding: 2rem;
@@ -54,55 +50,12 @@ body {
     border-radius: 8px;
     color: var(--accent-color);
 }
-.flappyAlinea {
-    font-size: 1.2em;
-    text-align: center;
-    margin-top: 20px;
-    padding: 2rem;
-    margin: 2rem auto;
-    width: 80%;
-    border-radius: 8px;
-    color: var(--accent-color);
-    box-shadow: 1 4px 6px rgba(0, 0, 0, 0.1);
-}
-.pctoolAlinea {
-    font-size: 1.2em;
-    text-align: left;
-    margin-top: 20px;
-    padding: 2rem;
-    margin: 2rem auto;
-    width: 80%;
-    border-radius: 8px;
-    color: var(--accent-color);
-    box-shadow: 1 4px 6px rgba(0, 0, 0, 0.1);
-}
-.pcToolimage {
-    width: 300px;
-    float: right;
-    margin-right: 2rem;
-    margin-top: -20px;
-}
 
-.flappyimage {
-    width: 500px;
-    display: block;
-    margin: 0 auto;
-}
-.footer {
-    background-color: #1e293b;
-    padding: 1rem;
-    text-align: center;
-    font-size: 0.9em;
-    color: var(--accent-color);
-    position: fixed;
-    bottom: 0;
-    width: 100%;
-}
 .pcContainer {
     width: 80%;
-    margin: 0 auto;
+    margin: 0 auto 2rem auto;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 2rem;
 }
 
@@ -112,14 +65,13 @@ body {
 
 .pcFoto {
     flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
-.pcToolimage {
-    width: 100%;
-    border-radius: 8px;
-}
-
-.pctoolAlinea {
+.pctoolAlinea,
+.flappyAlinea {
     font-size: 1.2em;
     text-align: left;
     color: var(--accent-color);
@@ -127,9 +79,80 @@ body {
     padding: 0;
 }
 
-.flappyimage {
-    width: 700px;
-    display: block;
-    margin: 0 auto;
+.pcToolimage {
+    width: 100%;
     border-radius: 8px;
+}
+
+.flappyimage {
+    width: 120%;
+    max-width: 800px;
+    border-radius: 8px;
+}
+/* alle download styles heb ik helaas met ai gedaan omdat ik creativity lack moet eerlijk zijn L */
+.downloadButton {
+    display: block;
+    width: 220px;
+
+    margin-top: 15px;
+
+    padding: 12px 24px;
+
+    background-color: #1e293b;
+    color: white;
+
+    text-decoration: none;
+    text-align: center;
+
+    border-radius: 8px;
+    border: 2px solid #334155;
+
+    font-weight: bold;
+
+    transition: all 0.2s ease;
+}
+.downloadButton:hover {
+    background-color: #334155;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.opdrachtGrid {
+    width: 90%;
+    margin: 2rem auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.opdrachtCard {
+    background-color: #1e293b;
+    color: var(--accent-color);
+
+    padding: 1.5rem;
+    border-radius: 8px;
+
+    display: flex;
+    flex-direction: column;
+
+    min-height: 220px;
+}
+
+.opdrachtCard h3 {
+    margin-top: 0;
+}
+
+.opdrachtCard p {
+    flex-grow: 1;
+}
+
+.footer {
+    background-color: #1e293b;
+    padding: 1rem;
+    text-align: center;
+    font-size: 0.9em;
+    color: var(--accent-color);
+
+    margin-top: auto;
 }
